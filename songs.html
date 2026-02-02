@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>TWICE Discography</title>
+  <link rel="stylesheet" href="discography.css">
+</head>
+<body>
+
+  
+  <nav class="navbar">
+            <div class="logo">TWICE WEB</div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="profile.html">Profile</a></li>
+                <li><a href="songs.html">Discography</a></li>
+                <li><a href="about.html" class="active">Feedback</a></li>
+            </ul>
+        </nav>
+  </header>
+
+  <header>
+    <h1>TWICE SONGS</h1>
+  </header>
+
+
+  <main class="discography">
+
+    
+   
+    <div class="album"
+     data-link="https://open.spotify.com/album/72WWZVAx6GtSbEeGESwDLo?si=ogINMjbhSX28M7Sz7blcRQ">
+    <img src="songs/story begins.jpeg">
+    </div>
+
+    <div class="album"
+     data-link="https://open.spotify.com/album/6q2oUEqL9uzVXHCeKoA8JV?si=ksmklAxzRXWwMsOsCXTmfg">
+    <img src="songs/page two.jpeg">
+    </div>
+
+    <div class="album"
+     data-link="https://open.spotify.com/album/5zQhaDNbiXHRqd8Y51I4vy?si=AbiHltDDT-2E5c_YIFA6ow">
+    <img src="songs/line 1.jpeg">
+    </div>
+
+    <div class="album"
+     data-link="https://open.spotify.com/album/2Mw8oK3aJKmOa9YGWqpN2W?si=ORNGerjZSF-Wsbvc9-nFbQ">
+    <img src="songs/line2.jpeg">
+    </div>
+     
+    <div class="album"
+     data-link="https://open.spotify.com/album/28PwDunFAR71toOCTYRvkf?si=Aa1l-VbSTGq-bOMkQAJ5BA">
+    <img src="songs/signal.jpeg">
+    </div>
+
+    <div class="album"
+     data-link="https://open.spotify.com/album/3hJXmK5gWN9P6jtZL0Lr2y?si=2hWiz6uuQsmeaLNhHeeJuQ">
+    <img src="songs/Twicetagram.jpeg">
+    </div>
+
+    <div class="album"
+     data-link="https://open.spotify.com/album/0R7pj4tnmcoUulrZGPo6nw?si=uSZEyXp1Tt-U49_4CRoiWw">
+    <img src="songs/merry happy.jpeg">
+    </div>
+
+    <div class="album"
+     data-link="https://open.spotify.com/album/5o5cJ6yZmcyy4y4hK0J6de?si=1_KWOMd5Qyu3SKaviaddAQ">
+    <img src="songs/cover 1.jpeg">
+    </div>
+
+    <div class="album"
+     data-link="https://open.spotify.com/album/2GKTroaa4ysyhEdvzpvUoM?si=JVpjTL2OT2WrzSTFv5IVYw">
+    <img src="songs/summer night.jpeg">
+    </div>
+
+    <div class="album"
+     data-link="https://open.spotify.com/album/25VunQEW0x2W6ALND2Mh4g?si=Dq3QeQ4FRWucEvizMIxCZQ">
+    <img src="songs/YES OR YES TWICE.jpeg">
+    </div>
+
+    <div class="album"
+     data-link="https://open.spotify.com/album/3aLpWFejbsdyafODLXRqwF?si=K9EEBlCdQ-yFSwJ-4WVXtg">
+    <img src="songs/fancy.jpeg">
+    </div>
+
+    <div class="album"
+     data-link="https://open.spotify.com/album/3NQBPabmRm3LzVcmtkTLfo?si=Z3kZcFFITfKfllbSXNRpWQ">
+    <img src="songs/feel special.jpeg">
+    </div>
+
+
+    <div class="album"
+     data-link="https://open.spotify.com/album/5YamV8eSywqu7g1Ms4GoqA?si=17dTqMZGRMW0xS5xCaFuSQ">
+    <img src="songs/STRATEGY.jpeg">
+    </div>
+
+    <div class="album"
+     data-link=" https://open.spotify.com/album/02dUOPB3MtmV5fawzaZiq6?si=EHLes4zqRLO-PEHahZ4Gzg">
+    <img src="songs/this is for.jpeg">
+    </div>
+
+    <div class="album"
+     data-link=" https://open.spotify.com/album/7zyibWit2LeHvy5h9utbfg?si=axBZsP-2TkuwFmAFJ6WLOQ">
+    <img src="songs/ten.jpeg">
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>ONCE WEBSITE</p>
+  </footer>
+
+<script>
+  let audio = new Audio();
+
+  document.querySelectorAll('.album').forEach(album => {
+
+    // CLICK → SPOTIFY ALBUM
+    album.addEventListener('click', () => {
+      window.open(album.dataset.link, '_blank');
+    });
+
+    // CLICK → YOUTUBE PLAYLIST
+    album.addEventListener('click', () => {
+      window.open(album.dataset.link, '_blank');
+    });
+
+  });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Feedback | TWICE WEB</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="about.css">
+</head>
+<body>
+
+  <!-- BACKGROUND -->
+  <div class="bg"></div>
+
+  <!-- OVERLAY -->
+  <div class="overlay">
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+      <div class="logo">TWICE WEB</div>
+      <ul>
+        <li><a href="index.html">Welcome</a></li>
+        <li><a href="profile.html">Profile</a></li>
+        <li><a href="songs.html">Discography</a></li>
+        <li><a href="about.html" class="active">Feedback</a></li>
+      </ul>
+    </nav>
+
+    <!-- FEEDBACK BOX -->
+    <div class="feedback-container">
+      <h1>Your Suggestion</h1>
+      <p>Share your thoughts with ONCE 💖</p>
+
+      <form id="feedbackForm">
+        <textarea placeholder="Write your suggestion here..." required></textarea>
+        <button type="submit">Send</button>
+      </form>
+    </div>
+
+  </div>
+
+  <!-- POPUP -->
+  <div class="popup" id="popup">
+    <div class="popup-box">
+      <h2>Thank you!</h2>
+      <p>Thank you for your suggestion!</p>
+      <button onclick="closePopup()">OK</button>
+    </div>
+  </div>
+
+  <!-- SCRIPT -->
+  <script>
+    const form = document.getElementById("feedbackForm");
+    const popup = document.getElementById("popup");
+
+    form.addEventListener("submit", function(e) {
+      e.preventDefault();
+      popup.classList.add("show");
+      form.reset();
+    });
+
+    function closePopup() {
+      popup.classList.remove("show");
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Im Nayeon</title>
+    <link rel="stylesheet" href="nayeon.css">
+</head>
+<body>
+
+<div class="overlay">
+    <div class="card animate">
+
+        <!-- Close -->
+        <a href="jeongyeon.html" class="slide next">›</a>
+        <a href="profile.html" class="close-btn">✕</a>
+        
+
+        <!-- LEFT -->
+        <div class="left">
+            <img src="nayeon/nayeon member.jpg" class="main-img">
+
+            <h1>IM NAYEON</h1>
+
+            <div class="birthday">
+                <span class="date">22</span>
+                <div>
+                    <p>SEPTEMBER</p>
+                    <p>BIRTHDAY</p>
+                </div>
+            </div>
+
+            <div class="navely">
+                <img src="nayeon/navely.png">
+                <span>NAVELY</span>
+            </div>
+        </div>
+
+        <!-- RIGHT -->
+        <div class="right">
+
+            <!-- PLAYER -->
+            <div class="player">
+                <img src="nayeon/NAYEON POP.jpeg">
+
+                <button class="play-btn" onclick="toggleMusic()">
+                    ▶ PLAY
+                </button>
+
+                <audio id="music">
+                    <source src="nayeon/pop.mp3" type="audio/mpeg">
+                </audio>
+            </div>
+
+            <!-- ABOUT -->
+            <div class="about">
+                <img src="nayeon/nayeonA.png">
+                <div>
+                    <h3>ABOUT</h3>
+                    <p>
+                        Anggota tertua di TWICE tetapi sering dijuluki
+                        "fake maknae" karena penampilannya yang imut.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<script>
+const music = document.getElementById("music");
+const btn = document.querySelector(".play-btn");
+
+function toggleMusic() {
+    if (music.paused) {
+        music.play();
+        btn.innerHTML = "⏸ PAUSE";
+    } else {
+        music.pause();
+        btn.innerHTML = "▶ PLAY";
+    }
+}
+</script>
+
+</body>
+</html>

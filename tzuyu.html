@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>TZUYU</title>
+    <link rel="stylesheet" href="TZUYU.CSS">
+</head>
+<body>
+
+<div class="overlay">
+    <div class="card animate">
+
+        <!-- Close -->
+        <a href="profile.html" class="close-btn">✕</a>
+        <a href="chaeyoung.html" class="slide prev">‹</a>
+        
+
+        <!-- LEFT -->
+        <div class="left">
+            <img src="TZUYU/TZUYU.jpg" class="main-img">
+
+            <h1>TZUYU</h1>
+
+            <div class="birthday">
+                <span class="date">14</span>
+                <div>
+                    <p>JUNE</p>
+                    <p>BIRTHDAY</p>
+                </div>
+            </div>
+
+            <div class="navely">
+                <img src="TZUYU/즈즈_이_Tzuyu__Lovely_Plushie_-removebg-preview.png">
+                <span>TZUVLY</span>
+            </div>
+        </div>
+
+        <!-- RIGHT -->
+        <div class="right">
+
+            <!-- PLAYER -->
+            <div class="player">
+                <img src="TZUYU/⠀⃝˚✶𓂂 ˳ׄ  𓂂.jpg">
+
+                <button class="play-btn" onclick="toggleMusic()">
+                    ▶ PLAY
+                </button>
+
+                <audio id="music">
+                    <source src="TZUYU/DIVE IN (TZUYU) Lyric Video.mp3" type="audio/mpeg">
+                </audio>
+            </div>
+
+            <!-- ABOUT -->
+            <div class="about">
+                <img src="TZUYU/A.jpg">
+                <div>
+                    <h3>ABOUT</h3>
+                    <p>
+                    Sebagai lead dancer dan vokalis, ia ikut berkontribusi menulis lirik lagu "Feel Special".
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<script>
+const music = document.getElementById("music");
+const btn = document.querySelector(".play-btn");
+
+function toggleMusic() {
+    if (music.paused) {
+        music.play();
+        btn.innerHTML = "⏸ PAUSE";
+    } else {
+        music.pause();
+        btn.innerHTML = "▶ PLAY";
+    }
+}
+</script>
+
+</body>
+</html>

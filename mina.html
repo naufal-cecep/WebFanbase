@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>MINA</title>
+    <link rel="stylesheet" href="mina.css">
+</head>
+<body>
+
+<div class="overlay">
+    <div class="card animate">
+
+        <!-- Close -->
+        <a href="profile.html" class="close-btn">✕</a>
+        <a href="jihyo.html" class="slide prev">‹</a>
+        <a href="dahyun.html" class="slide next">›</a>
+
+        <!-- LEFT -->
+        <div class="left">
+            <img src="MINA/minamember.jpeg" class="main-img">
+
+            <h1>MINA</h1>
+
+            <div class="birthday">
+                <span class="date">24</span>
+                <div>
+                    <p>MARCH</p>
+                    <p>BIRTHDAY</p>
+                </div>
+            </div>
+
+            <div class="navely">
+                <img src="MINA/mively.png">
+                <span>MIVELY</span>
+            </div>
+        </div>
+
+        <!-- RIGHT -->
+        <div class="right">
+
+            <!-- PLAYER -->
+            <div class="player">
+                <img src="MINA/cover.jpeg">
+
+                <button class="play-btn" onclick="toggleMusic()">
+                    ▶ PLAY
+                </button>
+
+                <audio id="music">
+                    <source src="MINA/stone.mp3" type="audio/mpeg">
+                </audio>
+            </div>
+
+            <!-- ABOUT -->
+            <div class="about">
+                <img src="MINA/minaA.jpeg">
+                <div>
+                    <h3>ABOUT</h3>
+                    <p>
+                    Hanya butuh waktu 1 tahun sebagai trainee di JYP Entertainment sebelum debut, menjadikannya salah satu yang tersingkat.                    
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<script>
+const music = document.getElementById("music");
+const btn = document.querySelector(".play-btn");
+
+function toggleMusic() {
+    if (music.paused) {
+        music.play();
+        btn.innerHTML = "⏸ PAUSE";
+    } else {
+        music.pause();
+        btn.innerHTML = "▶ PLAY";
+    }
+}
+</script>
+
+</body>
+</html>

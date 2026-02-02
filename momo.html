@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>MOMO</title>
+    <link rel="stylesheet" href="momo.css">
+</head>
+<body>
+
+<div class="overlay">
+    <div class="card animate">
+
+        <!-- Close -->
+        <a href="profile.html" class="close-btn">✕</a>
+        <a href="jeongyeon.html" class="slide prev">‹</a>
+        <a href="sana.html" class="slide next">›</a>
+
+        <!-- LEFT -->
+        <div class="left">
+            <img src="momo/momo.jpg" class="main-img">
+
+            <h1>MOMO</h1>
+
+            <div class="birthday">
+                <span class="date">9</span>
+                <div>
+                    <p>NOVEMBER</p>
+                    <p>BIRTHDAY</p>
+                </div>
+            </div>
+
+            <div class="navely">
+                <img src="momo/movely.png">
+                <span>MOVELY</span>
+            </div>
+        </div>
+
+        <!-- RIGHT -->
+        <div class="right">
+
+            <!-- PLAYER -->
+            <div class="player">
+                <img src="momo/move.jpeg">
+
+                <button class="play-btn" onclick="toggleMusic()">
+                    ▶ PLAY
+                </button>
+
+                <audio id="music">
+                    <source src="momo/movelikethat.mp3" type="audio/mpeg">
+                </audio>
+            </div>
+
+            <!-- ABOUT -->
+            <div class="about">
+                <img src="momo/momoA.jpeg">
+                <div>
+                    <h3>ABOUT</h3>
+                    <p>
+                        Dancing Machine Ia dikenal sebagai penari utama TWICE dan ahli menirukan koreografi boy group K-Pop 
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<script>
+const music = document.getElementById("music");
+const btn = document.querySelector(".play-btn");
+
+function toggleMusic() {
+    if (music.paused) {
+        music.play();
+        btn.innerHTML = "⏸ PAUSE";
+    } else {
+        music.pause();
+        btn.innerHTML = "▶ PLAY";
+    }
+}
+</script>
+
+</body>
+</html>

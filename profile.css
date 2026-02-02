@@ -1,0 +1,158 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Twice Writing Serif';
+}
+
+body {
+    background: linear-gradient(135deg, #ff5fa2, #ffb3c6, #ffe3b3);
+    min-height: 100vh;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    font-size: 42px;
+    font-weight: 700;
+}
+
+header p {
+    font-size: 18px;
+}
+
+/* SOCIAL SIDEBAR */
+.social-sidebar {
+    position: fixed;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    z-index: 100;
+}
+
+.social-sidebar a {
+    color: black;
+    font-size: 22px;
+    transition: 0.3s;
+}
+
+.social-sidebar a:hover {
+    color: #ff2f92;
+    transform: scale(1.2);
+}
+
+/* MEMBER GRID */
+.member-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+
+/* CARD */
+.member-card {
+    background: rgba(255, 255, 255, 0.85);
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    text-decoration: none;
+    color: black;
+    transition: 0.4s ease;
+    overflow: hidden;
+    cursor: pointer;
+    width: 250px;
+    display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.member-card:hover {
+    transform: scale(1.08);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+}
+
+/* IMAGE */
+.member-card img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;        
+    object-position: center;  
+    transition: transform 0.4s ease;
+}
+
+
+.member-card:hover img {
+    transform: scale(1.15);
+}
+
+/* NAME */
+.member-card h3 {
+    margin-top: 12px;
+    font-size: 20px;
+}
+
+/* FOOTER */
+footer {
+    background: linear-gradient(90deg, #ff2f92, #ff7ac8);
+    text-align: center;
+    padding: 15px;
+    color: white;
+}
+.left-image {
+    position: fixed;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 50px;
+}
+
+.logo {
+    font-family: 'Twice Writing Serif';
+    font-size: 36px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    color: #ff2fa0;
+}
+@media (max-width: 1024px) {
+    .member-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .member-container {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Yoo Jeongyeon</title>
+    <link rel="stylesheet" href="jeongyeon.css">
+</head>
+<body>
+
+<div class="overlay">
+    <div class="card animate">
+
+        <!-- Close -->
+        <a href="profile.html" class="close-btn">✕</a>
+        <a href="nayeon.html" class="slide prev">‹</a>
+        <a href="momo.html" class="slide next">›</a>
+
+        <!-- LEFT -->
+        <div class="left">
+            <img src="jeongyeon/jeongyeonmemmber.jpeg" class="main-img">
+
+            <h1>YOO JEONGYEON</h1>
+
+            <div class="birthday">
+                <span class="date">1</span>
+                <div>
+                    <p>NOVEMBER</p>
+                    <p>BIRTHDAY</p>
+                </div>
+            </div>
+
+            <div class="navely">
+                <img src="jeongyeon/jeongvly1.jpeg">
+                <span>JEONGVLY</span>
+            </div>
+        </div>
+
+        <!-- RIGHT -->
+        <div class="right">
+
+            <!-- PLAYER -->
+            <div class="player">
+                <img src="jeongyeon/fix a drink.jpeg">
+
+                <button class="play-btn" onclick="toggleMusic()">
+                    ▶ PLAY
+                </button>
+
+                <audio id="music">
+                    <source src="jeongyeon/FIX A DRINKs.mp3" type="audio/mpeg">
+                </audio>
+            </div>
+
+            <!-- ABOUT -->
+            <div class="about">
+                <img src="jeongyeon/jeongyeonA.jpeg">
+                <div>
+                    <h3>ABOUT</h3>
+                    <p>
+                        "Ibu" TWICE: Dikenal perhatian, suka bersih-bersih dorm, dan sering bersikap tegas tapi lembut (tsundere).
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<script>
+const music = document.getElementById("music");
+const btn = document.querySelector(".play-btn");
+
+function toggleMusic() {
+    if (music.paused) {
+        music.play();
+        btn.innerHTML = "⏸ PAUSE";
+    } else {
+        music.pause();
+        btn.innerHTML = "▶ PLAY";
+    }
+}
+</script>
+
+</body>
+</html>

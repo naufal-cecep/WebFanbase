@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title> JIHYO</title>
+    <link rel="stylesheet" href="jihyo.css">
+</head>
+<body>
+
+<div class="overlay">
+    <div class="card animate">
+
+        <!-- Close -->
+        <a href="profile.html" class="close-btn">✕</a>
+        <a href="sana.html" class="slide prev">‹</a>
+        <a href="mina.html" class="slide next">›</a>
+
+        <!-- LEFT -->
+        <div class="left">
+            <img src="jihyo/Jihyo Twice _3.jpeg" class="main-img">
+
+            <h1>JIHYO</h1>
+
+            <div class="birthday">
+                <span class="date">1</span>
+                <div>
+                    <p>FEBRUARY</p>
+                    <p>BIRTHDAY</p>
+                </div>
+            </div>
+
+            <div class="navely">
+                <img src="jihyo/jihyovly.png">
+                <span>JIVELY</span>
+            </div>
+        </div>
+
+        <!-- RIGHT -->
+        <div class="right">
+
+            <!-- PLAYER -->
+            <div class="player">
+                <img src="jihyo/zone.jpg">
+
+                <button class="play-btn" onclick="toggleMusic()">
+                    ▶ PLAY
+                </button>
+
+                <audio id="music">
+                    <source src="jihyo/killing.mp3" type="audio/mpeg">
+                </audio>
+            </div>
+
+            <!-- ABOUT -->
+            <div class="about">
+                <img src="jihyo/jihyoA.jpg">
+                <div>
+                    <h3>ABOUT</h3>
+                    <p>
+                         Jihyo sangat pemalu, sampai-sampai dia tidak berani meminta bantuan saat makan di luar atau membeli tiket bus dan kereta api.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<script>
+const music = document.getElementById("music");
+const btn = document.querySelector(".play-btn");
+
+function toggleMusic() {
+    if (music.paused) {
+        music.play();
+        btn.innerHTML = "⏸ PAUSE";
+    } else {
+        music.pause();
+        btn.innerHTML = "▶ PLAY";
+    }
+}
+</script>
+
+</body>
+</html>

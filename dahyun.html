@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>DAHYUN</title>
+    <link rel="stylesheet" href="dahyun.css">
+</head>
+<body>
+
+<div class="overlay">
+    <div class="card animate">
+
+        <!-- Close -->
+        <a href="profile.html" class="close-btn">✕</a>
+        <a href="mina.html" class="slide prev">‹</a>
+        <a href="chaeyoung.html" class="slide next">›</a>
+
+        <!-- LEFT -->
+        <div class="left">
+            <img src="dahyun/Dahyunmember.jpg" class="main-img">
+
+            <h1>KIM DAHYUN</h1>
+
+            <div class="birthday">
+                <span class="date">28</span>
+                <div>
+                    <p>MAY</p>
+                    <p>BIRTHDAY</p>
+                </div>
+            </div>
+
+            <div class="navely">
+                <img src="dahyun/DAVELY_️-removebg-preview.png">
+                <span>DAVELY</span>
+            </div>
+        </div>
+
+        <!-- RIGHT -->
+        <div class="right">
+
+            <!-- PLAYER -->
+            <div class="player">
+                <img src="dahyun/Dahyun.jpg">
+
+                <button class="play-btn" onclick="toggleMusic()">
+                    ▶ PLAY
+                </button>
+
+                <audio id="music">
+                    <source src="dahyun/CHESS (DAHYUN) Lyric Video.mp3" type="audio/mpeg">
+                </audio>
+            </div>
+
+            <!-- ABOUT -->
+            <div class="about">
+                <img src="dahyun/a.jpg">
+                <div>
+                    <h3>ABOUT</h3>
+                    <p>
+                    "Dubu" (Tofu): Julukan ini karena kulitnya yang putih dan lembut.                   
+                     </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<script>
+const music = document.getElementById("music");
+const btn = document.querySelector(".play-btn");
+
+function toggleMusic() {
+    if (music.paused) {
+        music.play();
+        btn.innerHTML = "⏸ PAUSE";
+    } else {
+        music.pause();
+        btn.innerHTML = "▶ PLAY";
+    }
+}
+</script>
+
+</body>
+</html>
